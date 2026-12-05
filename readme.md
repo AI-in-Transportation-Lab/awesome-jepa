@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 4, 2026 at 12:28:50 AM UTC
+December 5, 2026 at 06:50:52 AM UTC
 
 
 ## Theorem
 
-## Papers (418)
+## Papers (422)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -454,6 +454,10 @@ December 4, 2026 at 12:28:50 AM UTC
 - [FF-JEPA: Action-Free Task-Conditioned Subgoal Learning for Long-Horizon Planning with Latent World Models](https://arxiv.org/abs/2606.09311)
 - [Heart-JEPA:Learning Cross-View Representations for Cardiac MRI with Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2611.40012)
 - [Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition](https://arxiv.org/abs/2612.03235)
+- [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223)
+- [Cross-simulator transfer with foundation-model summaries: Toward robust SKA-era reionization inference](https://arxiv.org/abs/2608.26354)
+- [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)
+- [HieraJEPA: Hierarchical Joint-Embedding Predictive Architecture for Domain-Adaptive Object Detection](https://arxiv.org/abs/2612.05262)
 
 
 ## Library
