@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 6, 2026 at 06:38:29 AM UTC
+December 7, 2026 at 07:08:36 AM UTC
 
 
 ## Theorem
 
-## Papers (422)
+## Papers (426)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -458,6 +458,10 @@ December 6, 2026 at 06:38:29 AM UTC
 - [Cross-simulator transfer with foundation-model summaries: Toward robust SKA-era reionization inference](https://arxiv.org/abs/2608.26354)
 - [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)
 - [HieraJEPA: Hierarchical Joint-Embedding Predictive Architecture for Domain-Adaptive Object Detection](https://arxiv.org/abs/2612.05262)
+- [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941)
+- [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](https://arxiv.org/abs/2612.07779)
+- [Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA](https://arxiv.org/abs/2606.28446)
+- [SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?](https://arxiv.org/abs/2612.06501)
 
 
 ## Library
