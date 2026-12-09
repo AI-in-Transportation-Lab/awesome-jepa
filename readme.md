@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 8, 2026 at 10:23:21 AM UTC
+December 9, 2026 at 10:28:29 AM UTC
 
 
 ## Theorem
 
-## Papers (429)
+## Papers (431)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -465,6 +465,8 @@ December 8, 2026 at 10:23:21 AM UTC
 - [StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models](https://arxiv.org/abs/2611.40377)
 - [JEPAWG: Interpretable Hypernetworks for Weight-Space Physics](https://arxiv.org/abs/2607.07127)
 - [LURIA: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning](https://arxiv.org/abs/2612.09329)
+- [Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation](https://arxiv.org/abs/2612.13337)
+- [Laminar: Querying Biology at Any Scale with Tissue Embedding Fields](https://arxiv.org/abs/2612.12003)
 
 
 ## Library
