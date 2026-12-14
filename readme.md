@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 13, 2026 at 12:29:45 PM UTC
+December 14, 2026 at 01:12:41 PM UTC
 
 
 ## Theorem
 
-## Papers (439)
+## Papers (440)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -475,6 +475,7 @@ December 13, 2026 at 12:29:45 PM UTC
 - [Does Finer Supervision Help? Global, Face-Wise and Multi-Task Graph Learning for CAD-Based Drawability Prediction](https://arxiv.org/abs/2612.16639)
 - [Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations](https://arxiv.org/abs/2612.16452)
 - [Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One](https://arxiv.org/abs/2612.15785)
+- [Decoding JEPAs in Ultrasound Imaging](https://arxiv.org/abs/2612.18609)
 
 
 ## Library
