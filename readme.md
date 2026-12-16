@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 15, 2026 at 06:59:28 PM UTC
+December 16, 2026 at 11:25:09 AM UTC
 
 
 ## Theorem
 
-## Papers (446)
+## Papers (451)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -482,6 +482,11 @@ December 15, 2026 at 06:59:28 PM UTC
 - [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875)
 - [World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication](https://arxiv.org/abs/2612.20446)
 - [RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation](https://arxiv.org/abs/2612.20098)
+- [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](https://arxiv.org/abs/2612.24874)
+- [ABR-JEPA: Energy-Aware ABR Algorithm using JEPA World Models](https://arxiv.org/abs/2612.19092)
+- [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306)
+- [SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](https://arxiv.org/abs/2612.24096)
+- [From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI](https://arxiv.org/abs/2612.23060)
 
 
 ## Library
