@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 16, 2026 at 11:25:09 AM UTC
+December 17, 2026 at 05:11:55 AM UTC
 
 
 ## Theorem
 
-## Papers (451)
+## Papers (454)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -487,6 +487,9 @@ December 16, 2026 at 11:25:09 AM UTC
 - [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306)
 - [SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](https://arxiv.org/abs/2612.24096)
 - [From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI](https://arxiv.org/abs/2612.23060)
+- [Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA](https://arxiv.org/abs/2612.26729)
+- [Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series](https://arxiv.org/abs/2612.26644)
+- [Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals](https://arxiv.org/abs/2612.26477)
 
 
 ## Library
