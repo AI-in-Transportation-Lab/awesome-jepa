@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 20, 2026 at 04:16:48 AM UTC
+December 21, 2026 at 04:45:53 AM UTC
 
 
 ## Theorem
 
-## Papers (460)
+## Papers (462)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -496,6 +496,8 @@ December 20, 2026 at 04:16:48 AM UTC
 - [Inside the Maze: Explicit Planning Costs for Navigation Latent World Models](https://arxiv.org/abs/2612.27870)
 - [JEPA-SIM: Render-Free Closed-Loop Driving Simulation](https://arxiv.org/abs/2612.27831)
 - [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447)
+- [S^2^2-JEPA: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447)
+- [Post-training World Models for Control](https://arxiv.org/abs/2612.29520)
 
 
 ## Library
