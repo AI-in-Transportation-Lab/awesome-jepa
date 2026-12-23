@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 22, 2026 at 06:00:39 AM UTC
+December 23, 2026 at 05:24:22 AM UTC
 
 
 ## Theorem
 
-## Papers (465)
+## Papers (474)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -501,6 +501,15 @@ December 22, 2026 at 06:00:39 AM UTC
 - [ChangeJEPA: Learning and Planning in the Space of Changes](https://arxiv.org/abs/2612.32781)
 - [Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic](https://arxiv.org/abs/2612.32411)
 - [GLIM: Towards Generalizable Learning Representation for MILP](https://arxiv.org/abs/2612.31906)
+- [Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering](https://arxiv.org/abs/2612.35256)
+- [Roll-JEPA: Compressing the World Without Losing Control](https://arxiv.org/abs/2612.37438)
+- [JEPA Dots 2: Toward General Physical Intelligence](https://arxiv.org/abs/2612.36972)
+- [WavJEPA: Joint-Embedding Predictive Learning of General-Purpose Audio Representations From Raw Waveforms](https://arxiv.org/abs/2509.23238)
+- [GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes](https://arxiv.org/abs/2612.36031)
+- [Language-Reasoning JEPA: A Latent World Model for Planning over Language](https://arxiv.org/abs/2612.35332)
+- [PEIRA: Why JEPA Self-Distillation May Collapse and How to Prevent It](https://arxiv.org/abs/2605.17671)
+- [PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting](https://arxiv.org/abs/2612.37399)
+- [Boosting Compositional Generalization in VLAs with World Understanding from JEPA](https://arxiv.org/abs/2612.33834)
 
 
 ## Library
