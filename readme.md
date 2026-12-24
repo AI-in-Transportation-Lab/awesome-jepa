@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 23, 2026 at 05:24:22 AM UTC
+December 24, 2026 at 05:28:53 AM UTC
 
 
 ## Theorem
 
-## Papers (474)
+## Papers (481)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -510,6 +510,13 @@ December 23, 2026 at 05:24:22 AM UTC
 - [PEIRA: Why JEPA Self-Distillation May Collapse and How to Prevent It](https://arxiv.org/abs/2605.17671)
 - [PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting](https://arxiv.org/abs/2612.37399)
 - [Boosting Compositional Generalization in VLAs with World Understanding from JEPA](https://arxiv.org/abs/2612.33834)
+- [SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch](https://arxiv.org/abs/2612.39384)
+- [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](https://arxiv.org/abs/2612.39328)
+- [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254)
+- [An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center](https://arxiv.org/abs/2612.38557)
+- [Right Fit, Wrong Physics: SPLICE, an Open-Loop JEPA World Model with Valid Responses to Forcing](https://arxiv.org/abs/2605.00126)
+- [Context-Demand-Aware Control for N-gram Transformers](https://arxiv.org/abs/2612.37972)
+- [DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras](https://arxiv.org/abs/2612.37926)
 
 
 ## Library
