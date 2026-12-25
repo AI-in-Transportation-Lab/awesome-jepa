@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 24, 2026 at 05:28:53 AM UTC
+December 25, 2026 at 05:13:08 AM UTC
 
 
 ## Theorem
 
-## Papers (481)
+## Papers (485)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -517,6 +517,10 @@ December 24, 2026 at 05:28:53 AM UTC
 - [Right Fit, Wrong Physics: SPLICE, an Open-Loop JEPA World Model with Valid Responses to Forcing](https://arxiv.org/abs/2605.00126)
 - [Context-Demand-Aware Control for N-gram Transformers](https://arxiv.org/abs/2612.37972)
 - [DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras](https://arxiv.org/abs/2612.37926)
+- [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796)
+- [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](https://arxiv.org/abs/2612.40732)
+- [Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models](https://arxiv.org/abs/2610.27921)
+- [Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2612.40207)
 
 
 ## Library
