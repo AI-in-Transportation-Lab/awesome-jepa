@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 28, 2026 at 05:28:16 AM UTC
+December 29, 2026 at 06:30:55 AM UTC
 
 
 ## Theorem
 
-## Papers (485)
+## Papers (495)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -521,6 +521,16 @@ December 28, 2026 at 05:28:16 AM UTC
 - [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](https://arxiv.org/abs/2612.40732)
 - [Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models](https://arxiv.org/abs/2610.27921)
 - [Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2612.40207)
+- [TabJEPA: Learning Whom to Match for Synthetic Tabular Generation](https://arxiv.org/abs/2612.44082)
+- [DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation](https://arxiv.org/abs/2612.43888)
+- [LeFlow: Fast Planning with LeWorldModel via Flow Matching](https://arxiv.org/abs/2608.24855)
+- [CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound](https://arxiv.org/abs/2612.42631)
+- [Tunnel Room: Probing What JEPA World Models Preserve](https://arxiv.org/abs/2612.42557)
+- [Rank-JEPA: Relative Action Scoring with Latent Prediction Differences](https://arxiv.org/abs/2612.42507)
+- [Palm-JEPA: Structurally Anchored Joint-Embedding Predictive Architecture for Domain-Robust Palmprint Recognition](https://arxiv.org/abs/2612.42200)
+- [DSSF: Robust Latent State Construction for JEPA-Based Visual Planning](https://arxiv.org/abs/2612.42044)
+- [PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting](https://arxiv.org/abs/2612.41937)
+- [Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.41656)
 
 
 ## Library
