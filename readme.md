@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 29, 2026 at 06:30:55 AM UTC
+December 30, 2026 at 05:37:16 AM UTC
 
 
 ## Theorem
 
-## Papers (495)
+## Papers (502)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -531,6 +531,13 @@ December 29, 2026 at 06:30:55 AM UTC
 - [DSSF: Robust Latent State Construction for JEPA-Based Visual Planning](https://arxiv.org/abs/2612.42044)
 - [PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting](https://arxiv.org/abs/2612.41937)
 - [Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.41656)
+- [On JEPA Isotropy](https://arxiv.org/abs/2612.47036)
+- [Learning Goal-Conditioned Subgoals through Frozen Hierarchical World Models](https://arxiv.org/abs/2610.26179)
+- [More Information Can Worsen Alignment in Spectral JEPAs](https://arxiv.org/abs/2612.46358)
+- [PhiJEPA: Robust Visual Representations for World Models via Denoising Latent Predictions](https://arxiv.org/abs/2611.27516)
+- [GP-JEPA: Probabilistic World Models under Partial Observability](https://arxiv.org/abs/2612.36031)
+- [GoalPost: Moving the Goal in Latent Space Derails Planning in JEPA World Models](https://arxiv.org/abs/2611.00427)
+- [JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.44194)
 
 
 ## Library
