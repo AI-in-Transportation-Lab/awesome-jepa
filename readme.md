@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 30, 2026 at 05:37:16 AM UTC
+December 31, 2026 at 05:38:44 AM UTC
 
 
 ## Theorem
 
-## Papers (502)
+## Papers (505)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -538,6 +538,9 @@ December 30, 2026 at 05:37:16 AM UTC
 - [GP-JEPA: Probabilistic World Models under Partial Observability](https://arxiv.org/abs/2612.36031)
 - [GoalPost: Moving the Goal in Latent Space Derails Planning in JEPA World Models](https://arxiv.org/abs/2611.00427)
 - [JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.44194)
+- [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](https://arxiv.org/abs/2612.48890)
+- [S^2^2-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468)
+- [Differentiable Cardiac Electrophysiology Simulations for Digital Twinning of Action Potential Wave Dynamics from Spatio-Temporal Measurements](https://arxiv.org/abs/2607.15492)
 
 
 ## Library
