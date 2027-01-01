@@ -30,12 +30,12 @@ To keep the community up-to-date with the latest developments, this repository i
 Whether you are building self-supervised learning systems, researching representation learning, or experimenting with predictive architectures for vision, language, or multimodal tasks, this resource offers a centralized, evolving platform to explore the powerful and expanding universe of JEPA-based systems.
 
 ## Last Updated
-December 31, 2026 at 05:38:44 AM UTC
+January 1, 2027 at 05:57:46 AM UTC
 
 
 ## Theorem
 
-## Papers (505)
+## Papers (508)
 - [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665)
 - [HanoiWorld : A Joint Embedding Predictive Architecture BasedWorld Model for Autonomous Vehicle Controller](https://arxiv.org/abs/2601.01577)
 - [BERT-JEPA: Reorganizing CLS Embeddings for Language-Invariant Semantics](https://arxiv.org/abs/2601.00366)
@@ -541,6 +541,9 @@ December 31, 2026 at 05:38:44 AM UTC
 - [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](https://arxiv.org/abs/2612.48890)
 - [S^2^2-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468)
 - [Differentiable Cardiac Electrophysiology Simulations for Digital Twinning of Action Potential Wave Dynamics from Spatio-Temporal Measurements](https://arxiv.org/abs/2607.15492)
+- [JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models](https://arxiv.org/abs/2612.50227)
+- [From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources](https://arxiv.org/abs/2612.50135)
+- [WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability](https://arxiv.org/abs/2606.09936)
 
 
 ## Library
