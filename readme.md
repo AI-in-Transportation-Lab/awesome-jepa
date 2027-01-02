@@ -544,7 +544,7 @@ January 2, 2027 at 05:28:05 AM UTC
 - [JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models](https://arxiv.org/abs/2612.50227)
 - [From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources](https://arxiv.org/abs/2612.50135)
 - [WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability](https://arxiv.org/abs/2606.09936)
-
+- **[JEPA4RS — A Review of Joint-Embedding Predictive Architectures for Remote Sensing: From Representation Learning to World Models](https://github.com/aminurhossain/JEPA4RS)** — A critical review and searchable collection of 209 references covering JEPA-based remote sensing, Earth observation foundation models, and world models. [Project website](https://aminurhossain.github.io/JEPA4RS/).
 
 ## Library
 
